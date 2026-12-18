@@ -1,0 +1,6 @@
+streamlit>=1.40
+openai>=1.40
+gTTS>=2.5
+python-dotenv>=1.0
+pandas>=2.0
+pytest>=8.0
